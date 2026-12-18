@@ -2,7 +2,7 @@
 (() => {
   "use strict";
 
-  const API_BASE = "https://mental-health-2-jpkq.onrender.com";
+  const API_BASE = "https://mental-health-02.onrender.com";
 
   const form = document.getElementById("predict-form");
   const submitBtn = document.getElementById("submit-btn");
