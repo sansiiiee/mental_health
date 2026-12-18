@@ -2,7 +2,7 @@
 (() => {
   "use strict";
 
-  const API_BASE = "http://127.0.0.1:2202";
+  const API_BASE = "http://127.0.0.1:2201";
 
   const form = document.getElementById("predict-form");
   const submitBtn = document.getElementById("submit-btn");
@@ -18,7 +18,6 @@
   const scoreBandEl = document.getElementById("score-band");
   const scoreContextEl = document.getElementById("score-context");
   const gaugeFill = document.getElementById("gauge-fill");
-  const errorLabelEl = document.getElementById("error-label");
   const errorCopyEl = document.getElementById("error-copy");
 
   const GAUGE_ARC_LENGTH = 314; // approx pi * r(100)
@@ -201,11 +200,10 @@
     showState("result");
   }
 
-  function renderError(label, copy) {
-    errorLabelEl.textContent = label;
-    errorCopyEl.textContent = copy;
+   function renderError(label, copy) {
+    errorCopyEl.textContent = label + ": " + copy;
     showState("error");
-  }
+}
 
   // ---------------------------------------------------------
   // Parse FastAPI / Pydantic 422 error responses into
@@ -282,7 +280,7 @@
     } catch (err) {
       renderError(
         "Can't reach the server",
-        `Couldn't connect to ${API_BASE}. Make sure the backend is running (uvicorn main:app --port 2200 --reload) and reachable from this page.`
+        `Couldn't connect to ${API_BASE}. Make sure the backend is running (uvicorn main:app --port 2201 --reload) and reachable from this page.`
       );
     } finally {
       setSubmitting(false);
