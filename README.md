@@ -4,7 +4,7 @@ A Machine Learning-based web application that predicts a student's mental health
 
 The project explores how factors such as screen time, social media usage, sleep, physical activity, study hours, and stress levels relate to student well-being.
 
-## 🌐 Live Demo
+##  Live Demo
 
 **Try the application:**  
 https://mental-health-211.onrender.com
@@ -14,7 +14,7 @@ https://github.com/sansiiiee/mental_health
 
 ---
 
-## 📌 About the Project
+## About the Project
 
 Mental Health Signal is a student-focused Machine Learning project that uses lifestyle and digital behavior data to predict a mental health score.
 
